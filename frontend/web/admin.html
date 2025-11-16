@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Admin — MeuGateway</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="brand">MeuGateway — Admin</div></header>
+
+<main class="container">
+  <section class="card">
+    <h3>Faturamento (últimos 7 dias)</h3>
+    <canvas id="revenueChart" height="120"></canvas>
+  </section>
+
+  <section class="card">
+    <h3>Vendedores</h3>
+    <div id="merchantList">Carregando (demo)...</div>
+  </section>
+
+  <section class="card">
+    <h3>Transações recentes</h3>
+    <div id="adminTx">Sem dados (demo)</div>
+  </section>
+</main>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

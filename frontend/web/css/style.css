@@ -1,0 +1,110 @@
+/* ESTILO GERAL */
+body {
+    background: #0f0f0f;
+    color: #fff;
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CARD PRINCIPAL */
+.card {
+    background: #151515;
+    padding: 40px;
+    width: 350px;
+    border-radius: 16px;
+    box-shadow: 0 0 35px #000;
+    text-align: center;
+}
+
+.login-card h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 25px;
+}
+
+/* LOGO INTER */
+.logo-inter {
+    width: 140px;
+    margin-bottom: 20px;
+    opacity: 0.85;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    background: #222;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* BOTÃO */
+.btn-primary {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #ff6a00;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn-primary:hover {
+    background: #e35c00;
+}
+
+/* LINKS */
+.subtext {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.subtext a {
+    color: #ff6a00;
+    text-decoration: none;
+}
+
+.subtext a:hover {
+    text-decoration: underline;
+}
+
+/* ERROS */
+.error-text {
+    margin-top: 15px;
+    color: #ff3b30;
+    font-size: 14px;
+}
+/* CARD DE REGISTRO */
+.register-card h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* SUCESSO */
+.success-text {
+    margin-top: 15px;
+    color: #00d97e;
+    font-size: 15px;
+}
